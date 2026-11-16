@@ -1,7 +1,25 @@
 // AUTOMATICALLY GENERATED from your research portal profile. Do not edit —
 // changes here are overwritten. Add extra items or fixes in content.js instead.
-// Last updated: 2026-10-29
+// Last updated: 2026-11-16
 window.PORTAL_PUBLICATIONS = [
+  {
+    "year": "2026",
+    "title": "A comparative study to investigate the impact of novel house design on indoor air quality in rural Tanzania",
+    "authors": "O. S. Wood, J. B. Knudsen, H. Sloan Wood, L. von Seidlein, M. Mukaka, S. Mshamu",
+    "venue": "Scientific Reports",
+    "type": "Journal article",
+    "link": "https://adk.elsevierpure.com/en/publications/a-comparative-study-to-investigate-the-impact-of-novel-house-desi/",
+    "award": ""
+  },
+  {
+    "year": "2026",
+    "title": "Thermal comfort, ventilation and mosquito-borne disease risk in Zanzibar hospitals",
+    "authors": "O. S. Wood",
+    "venue": "Buildings and Cities, 7(1), 909",
+    "type": "Journal article",
+    "link": "https://adk.elsevierpure.com/en/publications/thermal-comfort-ventilation-and-mosquito-borne-disease-risk-in-za/",
+    "award": ""
+  },
   {
     "year": "2025",
     "title": "Healthy Homes: Architecture as a Global Health Intervention",
