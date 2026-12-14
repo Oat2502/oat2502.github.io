@@ -1,7 +1,16 @@
 // AUTOMATICALLY GENERATED from your research portal profile. Do not edit —
 // changes here are overwritten. Add extra items or fixes in content.js instead.
-// Last updated: 2026-11-16
+// Last updated: 2026-12-14
 window.PORTAL_PUBLICATIONS = [
+  {
+    "year": "2026",
+    "title": "Unbitten: Preventing hospital-acquired mosquito-borne disease through adaptions to the built environment",
+    "authors": "O. S. Wood",
+    "venue": "Royal Danish Academy - Architecture, Design, Conservation.",
+    "type": "Thesis",
+    "link": "https://adk.elsevierpure.com/en/publications/unbitten-preventing-hospital-acquired-mosquito-borne-disease-thro/",
+    "award": ""
+  },
   {
     "year": "2026",
     "title": "A comparative study to investigate the impact of novel house design on indoor air quality in rural Tanzania",
