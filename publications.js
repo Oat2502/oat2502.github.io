@@ -1,7 +1,16 @@
 // AUTOMATICALLY GENERATED from your research portal profile. Do not edit —
 // changes here are overwritten. Add extra items or fixes in content.js instead.
-// Last updated: 2026-12-14
+// Last updated: 2026-12-21
 window.PORTAL_PUBLICATIONS = [
+  {
+    "year": "2026",
+    "title": "Extreme heat and health: addressing blind spots through a social equity lens",
+    "authors": "N. Baumgart, C. Pereira Marghidan, T.-W. J. Tseng, C. Schulte, H. Eyles, K. Kumar, J. Namoano, O. S. Wood, D. Y. Abeywardhana, M. Del Carretto, F. McEvoy, S. Higuera Durán, P. Iyer, G. Teodora de Jesus Faleiro, A. Said, O. Rani Saha, R. Sorcher, L. Souilla, Z. Jovanovic Andersen, L. Skovgaard Andersen, N. Anwar, S. Dasgupta, F. de’ Donato, M. Nastar, J. Rand, E. Raju",
+    "venue": "Lancet Planetary Health",
+    "type": "Journal article",
+    "link": "https://adk.elsevierpure.com/en/publications/extreme-heat-and-health-addressing-blind-spots-through-a-social-e/",
+    "award": ""
+  },
   {
     "year": "2026",
     "title": "Unbitten: Preventing hospital-acquired mosquito-borne disease through adaptions to the built environment",
